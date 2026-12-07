@@ -1,14 +1,10 @@
-
 /* ===== General ===== */
-
 body {
     background-color: #FFFFFF;
     color: #252525;
     font-family: Arial, sans-serif;
     margin: 0;
 }
-
-
 /* ===== Header ===== */
 
 .header-bar {
@@ -57,8 +53,6 @@ body {
     padding: 12px 20px;
     border-radius: 25px;
 }
-
-
 /* ===== Hero Banner ===== */
 
 .main-section {
@@ -158,8 +152,6 @@ body {
     width: 100%;
     border-radius: 15px;
 }
-
-
 /* ===== Registration Heading ===== */
 
 .registration-section {
@@ -186,8 +178,6 @@ body {
 .registration-heading span {
     font-size: 18px;
 }
-
-
 /* ===== Form ===== */
 
 .registration-container {
@@ -237,8 +227,6 @@ body {
 textarea.form-input {
     height: 80px;
 }
-
-
 /* ===== Buttons ===== */
 
 .form-buttons {
@@ -272,9 +260,7 @@ textarea.form-input {
     background-color: #B42332;
 } 
 
-
 /* ===== Footer ===== */
-
 .footer-section {
     background-color: #252525;
     color: #FFFFFF;
@@ -298,7 +284,6 @@ textarea.form-input {
 
     background-color: #FCEBEC;
     color: #252525;
-
     font-size: 20px;
     font-weight: bold;
     line-height: 1.7;

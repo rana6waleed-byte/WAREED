@@ -2,11 +2,17 @@
 function validateForm() {
 
     var fullName = document.getElementById("fullName").value;
+
     var email = document.getElementById("email").value;
+
     var phone = document.getElementById("phone").value;
+
     var age = document.getElementById("age").value;
+
     var bloodGroup = document.getElementById("bloodGroup").value;
+
     var governorate = document.getElementById("governorate").value;
+    
     var address = document.getElementById("address").value;
 
     if (fullName == "" || email == "" || phone == "" ||
@@ -17,8 +23,8 @@ function validateForm() {
         return false;
     }
 
-    if (age < 18 || age > 65) {
-        alert("Age must be between 18 and 65.");
+    if (age < 18 || age > 60) {
+        alert("Age must be between 18 and 60.");
         return false;
     }
 
