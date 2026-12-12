@@ -5,54 +5,7 @@ body {
     font-family: Arial, sans-serif;
     margin: 0;
 }
-/* ===== Header ===== */
 
-.header-bar {
-    background-color: #FFFFFF;
-    padding: 15px 4%;
-}
-
-.header-inner {
-    overflow: hidden;
-}
-
-.logo-box {
-    float: left;
-    padding: 10px;
-}
-
-.logo-box a {
-    color: #252525;
-    text-decoration: none;
-    font-size: 25px;
-}
-
-.logo-box img {
-    vertical-align: middle;
-}
-
-.bar-box {
-    text-align: right;
-    padding: 20px 0;
-}
-
-.bar-box a {
-    color: #252525;
-    text-decoration: none;
-    font-size: 16px;
-    margin: 12px;
-}
-
-.bar-box a:hover {
-    color: #D94A55;
-}
-
-.bar-box .active {
-    background-color: #B42332;
-    color: #FFFFFF;
-    padding: 12px 20px;
-    border-radius: 25px;
-}
 /* ===== Hero Banner ===== */
 
 .main-section {
@@ -63,11 +16,12 @@ body {
             rgba(252, 235, 236, 0.95) 25%,
             rgba(252, 235, 236, 0) 55%
         ),
-        url("../images/blood-banner.png");
+        url("../images/hero-blood.png");
 
     background-repeat: no-repeat;
-    background-position: center;
-    background-size: cover;
+    background-position: center,right,center;
+    background-size: cover,contain;
+    
 }
 .main-inner {
     overflow: hidden;
@@ -288,4 +242,15 @@ textarea.form-input {
     font-weight: bold;
     line-height: 1.7;
     text-align: left;
+}
+.subtitle {
+    margin-bottom: 8px;
+}
+
+.main-buttons {
+    padding: 4px 0;
+}
+
+.main-section {
+    padding: 40px 20px 50px 20px;
 }
