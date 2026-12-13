@@ -1,0 +1,164 @@
+<html>
+<head>
+    <title>WAREED | Login</title>
+    <link rel="stylesheet" href="css/style.css" type="text/css">
+    <style>
+        .login-title {
+            text-align: center;
+            color: #252525;
+            font-size: 30px;
+            margin: 0 0 25px 0;
+        }
+
+        .form-group {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .form-input {
+            padding: 10px 15px;
+            background-color: #FCEBEC;
+            border: 1px solid #D94A55;
+            border-radius: 8px;
+            width: 260px;
+        }
+
+        .send-button {
+            background-color: #D94A55;
+            padding: 12px 40px;
+            margin: auto;
+            font-size: 18px;
+            color: #FFFFFF;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .error {
+            color: #B42332;
+            margin-top: 5px;
+            font-size: 14px;
+        }
+
+        .success {
+            color: #252525;
+            font-weight: bold;
+            font-size: 20px;
+            margin-top: 15px;
+            text-align: center;
+        }
+
+        .message-box {
+            visibility: hidden;
+            background: #FCEBEC;
+            padding: 10px;
+            border-radius: 8px;
+            margin-top: 8px;
+            font-size: 14px;
+            text-align: left;
+            width: 320px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- البار العلوي -->
+    <div class="header-bar">
+        <div class="header-inner">
+            <div class="logo-box">
+                <a href="home.html">
+                    <img src="images/logo.jpg" alt="WAREED logo" width="32">
+                    <b>WAREED</b>
+                </a>
+            </div>
+
+            <div class="bar-box">
+                <a href="home.html">Home</a>
+                <a href="registration.html">Register as Donor</a>
+                <a href="find-donors.html">Find Donors</a>
+                <a href="blood-request.html">Blood Request</a>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="login.html" class="active">Login</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- صفحة تسجيل الدخول -->
+    <div class="info-section white-bg">
+        <div class="section-box">
+
+            <h2 class="login-title">Login</h2>
+
+            <form name="form1">
+                <div class="form-group">
+                    <label>user name</label> <br/>
+                    <input type="text" name="username" class="form-input">
+                    <div id="userError" class="error"></div>
+                </div>
+
+                <div class="form-group">
+                    <label>password</label> <br/>
+                    <input type="password" name="password" class="form-input" id="passwordInput">
+                    <div id="passError" class="error"></div>
+                </div>
+
+                <div class="form-group">
+                    <input type="submit" class="send-button" value="login" onclick="formv(); return false;">
+                </div>
+
+                    <div id="pwdMessage" class="message-box">
+                        <ul>
+                            <li>At least 8 characters</li>
+                            <li>Upper &amp; lower case letters</li>
+                            <li>At least one number</li>
+                            <li>At least one special character (!@#$%^&amp;*)</li>
+                        </ul>
+                    </div>
+
+                <div id="successMsg" class="success"></div>
+            </form>
+
+        </div>
+    </div>
+
+    <!-- الفوتر -->
+    <div class="footer-section">
+        <div class="section-box">
+            <div class="footer-top">
+                <div class="footer-col-wide">
+                    <h3>WAREED</h3>
+                    <p>WAREED is a blood donation and donor connection platform that connects donors with people who need blood.</p>
+                    <p class="footer-tagline">WAREED - Every Drop Makes a Difference.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="registration.html">Register as Donor</a></li>
+                        <li><a href="find-donors.html">Find Donors</a></li>
+                        <li><a href="blood-request.html">Blood Request</a></li>
+                        <li><a href="dashboard.html">Dashboard</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Contact (Sample)</h3>
+                    <ul class="footer-links">
+                        <li>Email: wareed@gmail.com</li>
+                        <li>Phone: +201092170969</li>
+                        <li>Address: 32 Street, Cairo</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 WAREED. All rights reserved.</p>
+            </div>
+        </div>
+    </div>
+    <script src="js/login.js"></script>
+</body>
+</html>
