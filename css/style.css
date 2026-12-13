@@ -214,7 +214,6 @@ body {
     margin: 0 0 12px 0;
 }
 
-/* الأقسام العامة */
 .info-section {
     padding: 60px 20px;
 }
@@ -473,6 +472,4 @@ body {
 .footer-bottom p {
     margin: 0;
     font-size: 13px;
-
 }
-
